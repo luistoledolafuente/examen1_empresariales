@@ -1,0 +1,8 @@
+<h1>Lista de Articulos</h1>
+<a href="{% url 'crear_articulo' %}">Nuevo Curso</a>
+<ul>
+{% for articulo in articulos %}
+    <li>{{ articulo.titulo }} - <a href="{% url 'editar_articulo' articulo.id %}">Editar</a> - 
+    <a href="{% url 'eliminar_articulo' articulo.id %}">Eliminar</a></li>
+{% endfor %}
+</ul>
